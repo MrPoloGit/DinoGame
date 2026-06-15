@@ -1,0 +1,28 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Maven
+target/
+out/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# VS Code
+.vscode/
+
+# Compiled class files
+bin/
+*.class
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Keep lib/core.jar tracked if added
+!lib/core.jar
